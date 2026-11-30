@@ -1,0 +1,64 @@
+models:
+  # ── OpenRouter models (recommended — one API key for all) ──────────────────
+  # Free tier models (no cost)
+  meta-llama/llama-3.1-8b-instruct:free:
+    provider: "openrouter"
+    model_id: "meta-llama/llama-3.1-8b-instruct:free"
+    temperature: 0.0
+    max_tokens: 512
+
+  google/gemma-2-9b-it:free:
+    provider: "openrouter"
+    model_id: "google/gemma-2-9b-it:free"
+    temperature: 0.0
+    max_tokens: 512
+
+  qwen/qwen-2.5-72b-instruct:free:
+    provider: "openrouter"
+    model_id: "qwen/qwen-2.5-72b-instruct:free"
+    temperature: 0.0
+    max_tokens: 512
+
+  # Paid but very cheap
+  meta-llama/llama-3.1-70b-instruct:
+    provider: "openrouter"
+    model_id: "meta-llama/llama-3.1-70b-instruct"
+    temperature: 0.0
+    max_tokens: 512
+
+  mistralai/mixtral-8x7b-instruct:
+    provider: "openrouter"
+    model_id: "mistralai/mixtral-8x7b-instruct"
+    temperature: 0.0
+    max_tokens: 512
+
+  google/gemini-2.0-flash-001:
+    provider: "openrouter"
+    model_id: "google/gemini-2.0-flash-001"
+    temperature: 0.0
+    max_tokens: 512
+
+  # ── Direct API models (require their own API keys) ─────────────────────────
+  gpt-4o:
+    provider: "openai"
+    model_id: "gpt-4o"
+    temperature: 0.0
+    max_tokens: 512
+
+  claude-3-5-sonnet:
+    provider: "anthropic"
+    model_id: "claude-3-5-sonnet-20241022"
+    temperature: 0.0
+    max_tokens: 512
+
+  llama-3.1:
+    provider: "ollama"
+    model_id: "llama3.1"
+    base_url: "http://localhost:11434/v1"
+    temperature: 0.0
+    max_tokens: 512
+
+# ── Verifier & Judge models ──────────────────────────────────────────────────
+# These can be any model ID — OpenRouter models work here too
+verifier_model: "meta-llama/llama-3.1-8b-instruct:free"
+judge_model: "meta-llama/llama-3.1-8b-instruct:free"

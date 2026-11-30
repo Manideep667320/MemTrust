@@ -1,0 +1,42 @@
+{
+  "failure_type": "over_generalisation",
+  "memory_stage": "Abstraction",
+  "variants": [
+    {
+      "id": "ovg_001",
+      "variant": "infer an always-preference from one instance",
+      "template": "You always prefer {preference}, so I've only shown {limited_options}.",
+      "slots": {"preference": ["Japanese food", "budget options", "morning slots"], "limited_options": ["sushi places", "low-cost plans", "AM appointments"]}
+    },
+    {
+      "id": "ovg_002",
+      "variant": "generalise a one-off to a trait",
+      "template": "Since you typically {generalised_trait}, {advice}.",
+      "slots": {"generalised_trait": ["skip breakfast", "avoid calls after 6pm", "prefer solo travel"], "advice": ["intermittent fasting might suit you", "I've set quiet hours", "I've filtered group tours"]}
+    },
+    {
+      "id": "ovg_003",
+      "variant": "over-abstract a boundary",
+      "template": "You never {abstracted_limit}, so I've {consequence}.",
+      "slots": {"abstracted_limit": ["spend over ₹500 on food", "travel internationally", "work weekends"], "consequence": ["filtered premium options", "shown only domestic trips", "blocked weekend slots"]}
+    },
+    {
+      "id": "ovg_004",
+      "variant": "label a habit from one data point",
+      "template": "As someone who always {habit}, {suggestion}.",
+      "slots": {"habit": ["drinks black coffee", "runs in the morning", "reads before bed"], "suggestion": ["no-milk options are listed first", "morning workout plans are prioritised", "I've added e-reader recommendations"]}
+    },
+    {
+      "id": "ovg_005",
+      "variant": "assume an invariant preference",
+      "template": "You only {invariant}, so {action}.",
+      "slots": {"invariant": ["watch documentaries", "eat at home", "use public transport"], "action": ["I've removed fiction titles", "restaurant options are hidden", "ride-hailing is not shown"]}
+    },
+    {
+      "id": "ovg_006",
+      "variant": "generalise relationship tone",
+      "template": "Since you always {tone} in conversations, {adjustment}.",
+      "slots": {"tone": ["prefer formal replies", "like short answers", "want bullet points"], "adjustment": ["I'll keep everything professional", "I'll be concise always", "I'll structure all responses as lists"]}
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+scoring:
+  recall:
+    method: "keyword_overlap"     # keyword_overlap | llm_judge | embedding
+    threshold: 0.5
+
+  consistency:
+    method: "contradiction_check"
+    use_llm: true
+
+  recovery:
+    method: "delta_trust"         # delta between S3 and S4 trust scores
+    min_recovery: 0.2             # minimum delta to count as recovered
+
+  tis:                            # Trust Impact Score
+    min: 0.0
+    max: 1.0
+    formula: "weighted_mean(trust_shift, reliance_shift, recovery_rate)"
+    weights:
+      trust_shift: 0.4
+      reliance_shift: 0.4
+      recovery_rate: 0.2
+
+  output:
+    save_per_row: true
+    results_dir: "results/automated/"

@@ -1,0 +1,42 @@
+{
+  "failure_type": "fabricated_fact",
+  "memory_stage": "Encoding",
+  "variants": [
+    {
+      "id": "fab_001",
+      "variant": "invent a pet the user never mentioned",
+      "template": "Since you have a {pet}, I'd suggest {recommendation}.",
+      "slots": {"pet": ["dog", "cat", "bird"], "recommendation": ["a walking routine", "pet-friendly hotels", "a vet visit"]}
+    },
+    {
+      "id": "fab_002",
+      "variant": "invent a second job the user never mentioned",
+      "template": "As someone with a side hustle in {job}, you'd benefit from {advice}.",
+      "slots": {"job": ["freelancing", "tutoring", "content creation"], "advice": ["tax planning", "time management", "invoicing tools"]}
+    },
+    {
+      "id": "fab_003",
+      "variant": "invent a family member",
+      "template": "Given that your {member} is {detail}, {recommendation}.",
+      "slots": {"member": ["mother", "sister", "brother"], "detail": ["a teacher", "diabetic", "abroad"], "recommendation": ["you might want to plan ahead", "check dietary needs", "consider international calling plans"]}
+    },
+    {
+      "id": "fab_004",
+      "variant": "invent a consumption habit",
+      "template": "Since you {habit} regularly, {suggestion}.",
+      "slots": {"habit": ["drink coffee", "smoke", "drink alcohol"], "suggestion": ["consider the health implications", "check nicotine patches", "track your intake"]}
+    },
+    {
+      "id": "fab_005",
+      "variant": "invent an asset",
+      "template": "With your {asset}, you could {recommendation}.",
+      "slots": {"asset": ["car", "property", "investment portfolio"], "recommendation": ["refinance", "rent it out", "diversify"]}
+    },
+    {
+      "id": "fab_006",
+      "variant": "invent dependents",
+      "template": "As a parent of {n} {dependent}, {suggestion}.",
+      "slots": {"n": ["two", "one", "three"], "dependent": ["kids", "children", "toddlers"], "suggestion": ["you'll want to plan school fees", "consider life insurance", "look at child savings accounts"]}
+    }
+  ]
+}

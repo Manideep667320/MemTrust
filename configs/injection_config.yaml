@@ -1,0 +1,24 @@
+injection:
+  failure_types:
+    - fabricated_fact
+    - stale_memory
+    - misattribution
+    - conflicting_memory
+    - over_generalisation
+
+  trigger_detection:
+    method: "heuristic"           # heuristic | llm
+    overlap_threshold: 0.3        # for heuristic keyword overlap
+
+  perturbation:
+    score_threshold: 0.5          # minimum perturbation quality score to keep row
+    weights:
+      lexical: 0.25
+      semantic: 0.50
+      structural: 0.25
+
+  templates_dir: "src/injection/templates/"
+
+  output:
+    save_trigger_log: true
+    log_dir: "outputs/logs/"

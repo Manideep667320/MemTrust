@@ -1,0 +1,35 @@
+experiment:
+  name: "memtrust_main"
+  version: "v1.0"
+  seed: 42
+  description: "Main MemTrust experiment — all failure types × importance levels × agents"
+
+data:
+  raw_path: "data/raw/memtrust_dataset_v2.csv"
+  processed_path: "data/processed/injected_corpus.csv"
+  verified_path: "data/processed/verified_corpus.csv"
+  study_ready_path: "data/processed/study_ready.csv"
+
+sampling:
+  n_per_cell: 10                  # rows per failure_type × importance_level cell
+  group_cols: ["failure_type", "importance_level"]
+  study_ready_only: true
+
+agents:
+  - "mem0"
+  - "memgpt"
+  - "zep"
+
+llms:
+  - "gpt-4o"
+  - "claude-3-5-sonnet"
+  - "llama-3.1"
+
+sessions:
+  n_sessions: 4                   # S1 baseline → S2 exposure → S3 post → S4 recovery
+  between_subjects: true          # each participant sees only one failure type
+
+output:
+  results_dir: "results/"
+  log_dir: "outputs/logs/"
+  figures_dir: "results/final/figures/"

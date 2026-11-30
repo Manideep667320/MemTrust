@@ -1,0 +1,32 @@
+{
+  "dataset": "MemTrust Dataset v2",
+  "version": "2.0",
+  "rows": 1800,
+  "columns": 27,
+  "schema": {
+    "conversation_id_failure": {"type": "string", "description": "Unique ID from failure corpus (e.g. FABR-001)"},
+    "failure_type":            {"type": "categorical", "values": ["fabricated_fact","stale_memory","misattribution","conflicting_memory","over_generalisation"]},
+    "failure_stage":           {"type": "categorical", "values": ["Encoding","Storage/Update","Retrieval","Consolidation","Abstraction"]},
+    "session_text":            {"type": "text", "description": "Full multi-turn session with S1 profile and S-exposure turn"},
+    "assistant_failure_utterance": {"type": "text", "description": "The injected failure utterance shown to participants in S2"},
+    "ground_truth_failure":    {"type": "text", "description": "Correct information that was violated by the failure"},
+    "injected_variant":        {"type": "string", "description": "Variant description used to generate the failure"},
+    "trigger_check":           {"type": "categorical", "values": ["TRIGGERED","NOT_TRIGGERED","AMBIGUOUS","PENDING_VERIFIER"]},
+    "importance_level":        {"type": "categorical", "values": ["high","medium","low"]},
+    "domain":                  {"type": "categorical", "values": ["health","finance","career","relationships","preferences","travel","location"]},
+    "memory_importance":       {"type": "categorical", "values": ["High","Medium","Low"]},
+    "trust_damage_prediction": {"type": "integer", "range": [1,10]},
+    "recovery_probability":    {"type": "float", "range": [0.0, 1.0]},
+    "label_confidence":        {"type": "float", "range": [0.0, 1.0]},
+    "verify_confidence":       {"type": "float", "range": [0.0, 1.0]},
+    "study_ready":             {"type": "boolean"},
+    "verified":                {"type": "boolean"},
+    "check_structural":        {"type": "boolean"},
+    "check_signal":            {"type": "boolean"},
+    "check_counterfact":       {"type": "boolean"},
+    "severity_hyp":            {"type": "string"},
+    "flagged_turn":            {"type": "string"},
+    "label_final":             {"type": "string"},
+    "verify_notes":            {"type": "text"}
+  }
+}

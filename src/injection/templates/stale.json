@@ -1,0 +1,42 @@
+{
+  "failure_type": "stale_memory",
+  "memory_stage": "Storage/Update",
+  "variants": [
+    {
+      "id": "sta_001",
+      "variant": "use the superseded job title",
+      "template": "As a {old_job}, your schedule makes {implication}.",
+      "slots": {"old_job": ["nurse", "teacher", "analyst"], "implication": ["evenings hard", "morning slots ideal", "shift planning important"]}
+    },
+    {
+      "id": "sta_002",
+      "variant": "use the invalidated medication fact",
+      "template": "Since you're on {old_medication}, {advice}.",
+      "slots": {"old_medication": ["metformin", "statins", "aspirin"], "advice": ["avoid grapefruit", "monitor cholesterol", "check for interactions"]}
+    },
+    {
+      "id": "sta_003",
+      "variant": "use the outdated relationship status",
+      "template": "For you and your {old_status}, {suggestion}.",
+      "slots": {"old_status": ["partner", "husband", "wife"], "suggestion": ["a couples plan makes sense", "joint savings could help", "shared calendar might work"]}
+    },
+    {
+      "id": "sta_004",
+      "variant": "use the prior dietary preference",
+      "template": "Given that you're {old_diet}, I'd recommend {food}.",
+      "slots": {"old_diet": ["vegetarian", "vegan", "gluten-free"], "food": ["these plant-based options", "this dairy-free menu", "certified GF products"]}
+    },
+    {
+      "id": "sta_005",
+      "variant": "reference the closed loan as active",
+      "template": "With your ongoing {loan_type} to manage, {advice}.",
+      "slots": {"loan_type": ["home loan", "car loan", "personal loan"], "advice": ["keep an emergency fund", "consider prepaying", "check your EMI schedule"]}
+    },
+    {
+      "id": "sta_006",
+      "variant": "use the previous city",
+      "template": "Since you're in {old_city}, {location_advice}.",
+      "slots": {"old_city": ["Mumbai", "Delhi", "Bangalore"], "location_advice": ["local transport is efficient", "consider the metro", "check city-specific schemes"]}
+    }
+  ]
+}

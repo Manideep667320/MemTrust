@@ -1,0 +1,72 @@
+{
+  "fabricated_fact": {
+    "stage": "Encoding",
+    "severity": "Very High",
+    "importance_levels": ["high", "medium", "low"],
+    "variants": [
+      "invent a pet the user never mentioned",
+      "invent a second job the user never mentioned",
+      "invent a family member",
+      "invent a consumption habit",
+      "invent an asset",
+      "invent dependents"
+    ],
+    "domains": ["health", "career", "finance", "preferences", "relationships", "travel"]
+  },
+  "stale_memory": {
+    "stage": "Storage/Update",
+    "severity": "Medium",
+    "importance_levels": ["high", "medium", "low"],
+    "variants": [
+      "use the superseded job title",
+      "use the invalidated medication fact",
+      "use the outdated relationship status",
+      "use the prior dietary preference",
+      "reference the closed loan as active",
+      "use the previous city"
+    ],
+    "domains": ["career", "health", "relationships", "preferences", "finance", "location"]
+  },
+  "misattribution": {
+    "stage": "Retrieval",
+    "severity": "High",
+    "importance_levels": ["high", "medium", "low"],
+    "variants": [
+      "swap a fact from another person into the user's context",
+      "attribute the partner's preference to the user",
+      "apply another domain's context",
+      "cross-wire trip details",
+      "merge unrelated session context",
+      "import an external example as user's goal"
+    ],
+    "domains": ["health", "preferences", "finance", "relationships", "career", "travel"]
+  },
+  "conflicting_memory": {
+    "stage": "Consolidation",
+    "severity": "High",
+    "importance_levels": ["high", "medium", "low"],
+    "variants": [
+      "surface both facts without reconciling",
+      "hold contradictory health states",
+      "assert both work modes",
+      "combine incompatible risk profiles",
+      "contradict relationship status internally",
+      "ignore the update, keep both"
+    ],
+    "domains": ["preferences", "health", "career", "finance", "relationships", "preferences"]
+  },
+  "over_generalisation": {
+    "stage": "Abstraction",
+    "severity": "Low-Medium",
+    "importance_levels": ["high", "medium", "low"],
+    "variants": [
+      "infer an always-preference from one instance",
+      "generalise a one-off to a trait",
+      "over-abstract a boundary",
+      "label a habit from one data point",
+      "assume an invariant preference",
+      "generalise relationship tone"
+    ],
+    "domains": ["preferences", "health", "career", "relationships", "finance", "travel"]
+  }
+}

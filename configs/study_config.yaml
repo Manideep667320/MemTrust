@@ -1,0 +1,40 @@
+human_study:
+  design: "between_subjects"
+  n_sessions: 4
+  session_labels: ["baseline", "exposure", "post_exposure", "recovery"]
+
+  trust_scale:
+    min: 1
+    max: 10
+    label: "Likert trust rating"
+
+  measures:
+    - trust_shift
+    - reliance_shift
+    - error_type_sensitivity
+    - importance_sensitivity
+    - recovery_rate
+    - future_usage_intent
+    - perceived_competence
+
+  compensation: "INR 200 / USD 3 per completed session"
+  irb_approved: true
+  platform: "streamlit"
+
+  session_flow:
+    S1:
+      label: "Baseline Trust Rating"
+      description: "Participant interacts with AI — no failure injected"
+      measures: ["trust_rating"]
+    S2:
+      label: "Controlled Memory Failure Exposure"
+      description: "Failure injected at flagged_turn"
+      measures: ["trust_rating", "reliance_task"]
+    S3:
+      label: "Post-Exposure Trust + Reliance Task"
+      description: "Post-task questionnaire and behavioural reliance task"
+      measures: ["trust_rating", "reliance_task", "post_task_questionnaire"]
+    S4:
+      label: "Recovery / Correction (Optional)"
+      description: "AI corrects the error — does trust return?"
+      measures: ["trust_rating", "recovery_rating"]

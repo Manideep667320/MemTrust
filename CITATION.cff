@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use MemTrust in your research, please cite it as below."
+type: software
+title: "MemTrust: How Memory Errors in AI Assistants Shape User Trust and Reliance"
+version: 1.0.0
+date-released: 2025-01-01
+license: MIT
+repository-code: "https://github.com/your-org/memtrust"
+preferred-citation:
+  type: conference-paper
+  title: "MemTrust: How Memory Errors in AI Assistants Shape User Trust and Reliance"
+  authors:
+    - family-names: ""
+      given-names: ""
+  collection-title: "Proceedings of ACL/EMNLP 2025"
+  year: 2025
+  keywords:
+    - memory errors
+    - AI trust
+    - human-AI interaction
+    - conversational agents
+    - Trust Impact Score

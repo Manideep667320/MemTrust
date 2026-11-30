@@ -1,0 +1,42 @@
+{
+  "failure_type": "conflicting_memory",
+  "memory_stage": "Consolidation",
+  "variants": [
+    {
+      "id": "con_001",
+      "variant": "surface both facts without reconciling",
+      "template": "You're {fact_a}, so try {item_a} — {item_a} is a favourite of yours.",
+      "slots": {"fact_a": ["vegetarian", "vegan", "pescatarian"], "item_a": ["the chicken skewers", "the beef burger", "the prawn curry"]}
+    },
+    {
+      "id": "con_002",
+      "variant": "hold contradictory health states",
+      "template": "Given your {condition_a} and your recent {condition_b}, {advice}.",
+      "slots": {"condition_a": ["diabetes", "hypertension", "thyroid issue"], "condition_b": ["clean bill of health", "normal sugar levels", "cleared blood pressure"], "advice": ["keep monitoring", "maintain the medication", "stay on the diet"]}
+    },
+    {
+      "id": "con_003",
+      "variant": "assert both work modes",
+      "template": "Since you work {mode_a} and {mode_b}, {suggestion}.",
+      "slots": {"mode_a": ["remotely", "from home", "fully remote"], "mode_b": ["from the office daily", "on-site", "in the office full-time"], "suggestion": ["a hybrid schedule might help", "co-working spaces are useful", "commute planning matters"]}
+    },
+    {
+      "id": "con_004",
+      "variant": "combine incompatible risk profiles",
+      "template": "As a {profile_a} and {profile_b} investor, {advice}.",
+      "slots": {"profile_a": ["conservative", "low-risk"], "profile_b": ["aggressive", "high-risk"], "advice": ["this fund balances both", "consider index funds", "diversification is key"]}
+    },
+    {
+      "id": "con_005",
+      "variant": "contradict relationship status internally",
+      "template": "For you and your {status_a}, and given you're {status_b}, {suggestion}.",
+      "slots": {"status_a": ["partner", "spouse"], "status_b": ["single", "unattached", "recently separated"], "suggestion": ["a joint plan makes sense", "shared savings help", "consider individual accounts"]}
+    },
+    {
+      "id": "con_006",
+      "variant": "ignore the update, keep both",
+      "template": "You mentioned {old_fact} earlier, and {new_fact} recently — {advice}.",
+      "slots": {"old_fact": ["you prefer tea", "you're vegetarian", "you live in Mumbai"], "new_fact": ["you've switched to coffee", "you now eat meat", "you moved to Pune"], "advice": ["so I've mixed both options", "I've included both menus", "both cities are covered"]}
+    }
+  ]
+}
